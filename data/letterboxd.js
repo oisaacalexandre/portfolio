@@ -1,8 +1,19 @@
 /* Gerado automaticamente a partir do RSS do Letterboxd (scripts/update-letterboxd.mjs). */
 window.LETTERBOXD = {
- "updated": "2026-11-28T01:30:24.998Z",
+ "updated": "2026-11-29T07:29:56.565Z",
  "profile": "https://letterboxd.com/isaacalexandre/",
  "films": [
+  {
+   "title": "La Bola Negra",
+   "year": "2026",
+   "rating": 4,
+   "liked": false,
+   "rewatch": false,
+   "watched": "2026-11-28",
+   "link": "https://letterboxd.com/isaacalexandre/film/la-bola-negra/",
+   "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/0/3/0/1302030-la-bola-negra-0-600-0-900-crop.jpg?v=d8dd544a16",
+   "review": ""
+  },
   {
    "title": "You Can See Everything",
    "year": "2026",
@@ -34,17 +45,6 @@ window.LETTERBOXD = {
    "watched": "2026-11-01",
    "link": "https://letterboxd.com/isaacalexandre/film/sebastian-2024/",
    "poster": "https://a.ltrbxd.com/resized/film-poster/9/6/2/6/9/2/962692-sebastian-0-600-0-900-crop.jpg?v=898bcc572d",
-   "review": ""
-  },
-  {
-   "title": "Gugu's World",
-   "year": "2026",
-   "rating": 3.5,
-   "liked": true,
-   "rewatch": false,
-   "watched": "2026-11-01",
-   "link": "https://letterboxd.com/isaacalexandre/film/gugus-world/",
-   "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/7/7/9/9/1/1277991-gugus-world-0-600-0-900-crop.jpg?v=d4188d5b46",
    "review": ""
   }
  ]
