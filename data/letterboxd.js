@@ -1,8 +1,19 @@
 /* Gerado automaticamente a partir do RSS do Letterboxd (scripts/update-letterboxd.mjs). */
 window.LETTERBOXD = {
- "updated": "2026-11-29T07:29:56.565Z",
+ "updated": "2026-11-30T01:37:18.793Z",
  "profile": "https://letterboxd.com/isaacalexandre/",
  "films": [
+  {
+   "title": "The Social Reckoning",
+   "year": "2026",
+   "rating": 1,
+   "liked": false,
+   "rewatch": false,
+   "watched": "2026-11-29",
+   "link": "https://letterboxd.com/isaacalexandre/film/the-social-reckoning/",
+   "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/6/4/6/6/9/1164669-the-social-reckoning-0-600-0-900-crop.jpg?v=e880229a7f",
+   "review": ""
+  },
   {
    "title": "La Bola Negra",
    "year": "2026",
@@ -34,17 +45,6 @@ window.LETTERBOXD = {
    "watched": "2026-11-02",
    "link": "https://letterboxd.com/isaacalexandre/film/twin-peaks/",
    "poster": "https://a.ltrbxd.com/resized/film-poster/3/8/4/5/5/7/384557-twin-peaks-0-600-0-900-crop.jpg?v=dd1938c1f2",
-   "review": ""
-  },
-  {
-   "title": "Sebastian",
-   "year": "2024",
-   "rating": 3.5,
-   "liked": false,
-   "rewatch": false,
-   "watched": "2026-11-01",
-   "link": "https://letterboxd.com/isaacalexandre/film/sebastian-2024/",
-   "poster": "https://a.ltrbxd.com/resized/film-poster/9/6/2/6/9/2/962692-sebastian-0-600-0-900-crop.jpg?v=898bcc572d",
    "review": ""
   }
  ]
