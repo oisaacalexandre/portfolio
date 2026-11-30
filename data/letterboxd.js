@@ -1,8 +1,19 @@
 /* Gerado automaticamente a partir do RSS do Letterboxd (scripts/update-letterboxd.mjs). */
 window.LETTERBOXD = {
- "updated": "2026-11-30T01:37:18.793Z",
+ "updated": "2026-11-30T07:52:54.266Z",
  "profile": "https://letterboxd.com/isaacalexandre/",
  "films": [
+  {
+   "title": "The Worst Person in the World",
+   "year": "2021",
+   "rating": 4,
+   "liked": true,
+   "rewatch": false,
+   "watched": "2026-11-29",
+   "link": "https://letterboxd.com/isaacalexandre/film/the-worst-person-in-the-world/",
+   "poster": "https://a.ltrbxd.com/resized/film-poster/5/8/5/2/5/8/585258-the-worst-person-in-the-world-0-600-0-900-crop.jpg?v=92bc344c27",
+   "review": ""
+  },
   {
    "title": "The Social Reckoning",
    "year": "2026",
@@ -34,17 +45,6 @@ window.LETTERBOXD = {
    "watched": "2026-11-27",
    "link": "https://letterboxd.com/isaacalexandre/film/you-can-see-everything/",
    "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74",
-   "review": ""
-  },
-  {
-   "title": "Twin Peaks",
-   "year": "1989",
-   "rating": 5,
-   "liked": true,
-   "rewatch": false,
-   "watched": "2026-11-02",
-   "link": "https://letterboxd.com/isaacalexandre/film/twin-peaks/",
-   "poster": "https://a.ltrbxd.com/resized/film-poster/3/8/4/5/5/7/384557-twin-peaks-0-600-0-900-crop.jpg?v=dd1938c1f2",
    "review": ""
   }
  ]
