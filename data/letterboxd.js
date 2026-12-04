@@ -1,8 +1,19 @@
 /* Gerado automaticamente a partir do RSS do Letterboxd (scripts/update-letterboxd.mjs). */
 window.LETTERBOXD = {
- "updated": "2026-12-03T08:50:39.365Z",
+ "updated": "2026-12-04T02:34:55.625Z",
  "profile": "https://letterboxd.com/isaacalexandre/",
  "films": [
+  {
+   "title": "The Hunger Games",
+   "year": "2012",
+   "rating": 3.5,
+   "liked": true,
+   "rewatch": true,
+   "watched": "2026-12-03",
+   "link": "https://letterboxd.com/isaacalexandre/film/the-hunger-games/1/",
+   "poster": "https://a.ltrbxd.com/resized/sm/upload/x3/tw/wu/z4/vAkjFEm76Lu5hSevquxPgQ91OtI-0-600-0-900-crop.jpg?v=f4bfaf16df",
+   "review": ""
+  },
   {
    "title": "The Hunger Games: Sunrise on the Reaping",
    "year": "2026",
@@ -34,17 +45,6 @@ window.LETTERBOXD = {
    "watched": "2026-11-29",
    "link": "https://letterboxd.com/isaacalexandre/film/the-social-reckoning/",
    "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/6/4/6/6/9/1164669-the-social-reckoning-0-600-0-900-crop.jpg?v=e880229a7f",
-   "review": ""
-  },
-  {
-   "title": "La Bola Negra",
-   "year": "2026",
-   "rating": 4,
-   "liked": false,
-   "rewatch": false,
-   "watched": "2026-11-28",
-   "link": "https://letterboxd.com/isaacalexandre/film/la-bola-negra/",
-   "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/0/2/0/3/0/1302030-la-bola-negra-0-600-0-900-crop.jpg?v=d8dd544a16",
    "review": ""
   }
  ]
