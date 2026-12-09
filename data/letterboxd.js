@@ -1,8 +1,19 @@
 /* Gerado automaticamente a partir do RSS do Letterboxd (scripts/update-letterboxd.mjs). */
 window.LETTERBOXD = {
- "updated": "2026-12-08T01:34:06.408Z",
+ "updated": "2026-12-09T08:06:51.265Z",
  "profile": "https://letterboxd.com/isaacalexandre/",
  "films": [
+  {
+   "title": "The Kid Detective",
+   "year": "2020",
+   "rating": 3.5,
+   "liked": false,
+   "rewatch": false,
+   "watched": "2026-12-08",
+   "link": "https://letterboxd.com/isaacalexandre/film/the-kid-detective/",
+   "poster": "https://a.ltrbxd.com/resized/film-poster/6/4/3/6/4/9/643649-the-kid-detective-0-600-0-900-crop.jpg?v=815ee322b9",
+   "review": ""
+  },
   {
    "title": "Cure",
    "year": "1997",
@@ -34,17 +45,6 @@ window.LETTERBOXD = {
    "watched": "2026-12-06",
    "link": "https://letterboxd.com/isaacalexandre/film/blow-out/",
    "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/1/0/9/45109-blow-out-0-600-0-900-crop.jpg?v=0d7535d1bb",
-   "review": ""
-  },
-  {
-   "title": "Dune",
-   "year": "2021",
-   "rating": 4,
-   "liked": true,
-   "rewatch": true,
-   "watched": "2026-12-06",
-   "link": "https://letterboxd.com/isaacalexandre/film/dune-2021/3/",
-   "poster": "https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751",
    "review": ""
   }
  ]
